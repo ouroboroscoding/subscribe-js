@@ -1,6 +1,6 @@
 {
 	"name": "@ouroboros/subscribe",
-	"version": "1.3.2",
+	"version": "1.3.3",
 	"description": "A class that allows adding easy subscription and notification abilities by extending it",
 	"main": "index.js",
 	"types": "index.d.ts",

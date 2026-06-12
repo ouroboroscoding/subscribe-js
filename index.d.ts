@@ -48,17 +48,29 @@ export default class Subscribe extends Clone {
      */
     get(): any;
     /**
+     * Notify
+     *
+     * Calls all the subscriber callbacks
+     *
+     * @name notify
+     * @access public
+     * @returns void
+     */
+    notify(): void;
+    /**
      * Set
      *
      * If the data has changed, stores the new data and sends a copy of it to
-     * all callbacks, then returns true. Else, returns false and does nothing
+     * all callbacks (if notify is not set to false), then returns true.
+     * Else, returns false and does nothing
      *
      * @name set
      * @access public
      * @param data The new data to set and then send
+     * @param notify Set to false to not notify subscribers
      * @returns bool
      */
-    set(data: any): boolean;
+    set(data: any, notify?: boolean): boolean;
     /**
      * Subscribe
      *
